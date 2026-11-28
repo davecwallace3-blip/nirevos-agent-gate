@@ -4,4 +4,4 @@
 # Authorization does not override the kill switch.
 
 GATES-PASSED 2026-11-25
-AUTHORIZE DAV-22 until 2026-12-01 supervised pilot
+AUTHORIZE DAV-23 until 2026-11-30 scheduled pilot
