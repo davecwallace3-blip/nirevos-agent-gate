@@ -6,3 +6,4 @@
 AUTHORIZE DAV-26 until 2026-12-06 onboarding navigation fix
 AUTHORIZE DAV-27 until 2026-12-06 onboarding duplicate taps and retry tests
 GATES-PASSED 2026-11-25
+AUTHORIZE DAV-29 until 2026-11-30 scheduled pilot
