@@ -19,3 +19,4 @@ AUTHORIZE DAV-29 until 2027-01-04 Town A walking preview
 AUTHORIZE DAV-43 until 2026-12-19 Storage migration harness and CI integration per issue scope; no deployment or SQL applied to remote databases
 AUTHORIZE DAV-45 until 2026-12-19 Implement staging automation within DAV-45 scope
 AUTHORIZE DAV-46 until 2026-12-19 Update agent rules within DAV-46 scope
+Activate global agent pause
