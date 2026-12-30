@@ -4,4 +4,4 @@
 # Authorization does not override the kill switch.
 GATES-PASSED 2026-12-29
 AGENTS-PAUSED
- 
+AUTHORIZE DAV-30 until 2026-12-30, supervised run
